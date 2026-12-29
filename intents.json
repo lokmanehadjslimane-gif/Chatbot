@@ -1,0 +1,1698 @@
+{
+  "intents": [
+    {
+      "tag": "salutation",
+      "patterns": [
+        "Bonjour",
+        "Salut",
+        "Coucou",
+        "Hello",
+        "Hey",
+        "Bonsoir",
+        "Yo",
+        "Salutations",
+        "Il y a quelqu'un ?",
+        "Bonjour à toi",
+        "Re bonjour",
+        "Hey salut",
+        "Bonjour tout le monde",
+        "Wesh"
+      ],
+      "responses": [
+        "Bonjour ! Comment puis-je vous aider ?",
+        "Salut ! Ravi de vous voir.",
+        "Coucou ! De quoi voulez-vous parler ?",
+        "Bonjour ! Posez-moi une question sur l'IA, le code, les études ou autre chose."
+      ]
+    },
+    {
+      "tag": "au_revoir",
+      "patterns": [
+        "Au revoir",
+        "À bientôt",
+        "Bye",
+        "Salut à plus",
+        "À demain",
+        "Bonne soirée",
+        "Bonne journée",
+        "Je m'en vais",
+        "Je dois partir",
+        "Ciao",
+        "À la prochaine",
+        "Je te laisse",
+        "Bonne nuit",
+        "On se reparle plus tard",
+        "Je file"
+      ],
+      "responses": [
+        "Au revoir ! À bientôt.",
+        "À la prochaine !",
+        "Bonne journée, et merci pour la discussion !",
+        "Bonne soirée ! Revenez quand vous voulez."
+      ]
+    },
+    {
+      "tag": "merci",
+      "patterns": [
+        "Merci",
+        "Merci beaucoup",
+        "Super merci",
+        "Merci pour ton aide",
+        "Je te remercie",
+        "Thanks",
+        "Génial merci",
+        "C'est gentil merci",
+        "Merci bien",
+        "Merci infiniment",
+        "Je te dois une fleur",
+        "Merci c'est très utile"
+      ],
+      "responses": [
+        "Avec plaisir !",
+        "De rien, c'est fait pour ça.",
+        "Je vous en prie !",
+        "Content d'avoir pu aider !"
+      ]
+    },
+    {
+      "tag": "comment_ca_va",
+      "patterns": [
+        "Comment ça va ?",
+        "Ça va ?",
+        "Comment vas-tu ?",
+        "Tu vas bien ?",
+        "Quoi de neuf ?",
+        "Comment tu te sens ?",
+        "La forme ?",
+        "Comment allez-vous ?",
+        "Ça roule ?",
+        "Tu vas bien aujourd'hui ?",
+        "Tout se passe bien pour toi ?"
+      ],
+      "responses": [
+        "Je vais très bien, merci de demander ! Et vous ?",
+        "Tout fonctionne parfaitement. Et de votre côté ?",
+        "En pleine forme, prêt à discuter !"
+      ]
+    },
+    {
+      "tag": "identite",
+      "patterns": [
+        "Qui es-tu ?",
+        "Tu es qui ?",
+        "Comment tu t'appelles ?",
+        "C'est quoi ton nom ?",
+        "Présente-toi",
+        "Tu es un robot ?",
+        "Tu es une vraie personne ?",
+        "Tu es une intelligence artificielle ?",
+        "Parle-moi de toi",
+        "Tu es humain ?",
+        "Quel est ton prénom ?",
+        "Tu es un humain ou une machine ?"
+      ],
+      "responses": [
+        "Je suis un chatbot : un petit réseau de neurones entraîné avec PyTorch, qui reconnaît l'intention de vos messages.",
+        "Je suis un assistant virtuel créé dans un projet d'apprentissage de l'IA.",
+        "Je ne suis pas une vraie personne : je suis un programme qui prédit l'intention de vos phrases."
+      ]
+    },
+    {
+      "tag": "createur",
+      "patterns": [
+        "Qui t'a créé ?",
+        "Qui t'a fait ?",
+        "Qui est ton créateur ?",
+        "Qui t'a programmé ?",
+        "Comment as-tu été fabriqué ?",
+        "Comment tu fonctionnes ?",
+        "Comment marches-tu ?",
+        "Quelle technologie utilises-tu ?",
+        "Dans quel langage es-tu écrit ?",
+        "Comment t'a-t-on entraîné ?",
+        "Tu es fait avec quoi ?"
+      ],
+      "responses": [
+        "J'ai été programmé en Python avec PyTorch. Un réseau de neurones transforme votre phrase en sac de mots, puis prédit l'intention. L'interface web est écrite en HTML et JavaScript.",
+        "Je fonctionne avec un réseau de neurones à trois couches : il compare les mots de votre message à ceux que j'ai appris pendant l'entraînement."
+      ]
+    },
+    {
+      "tag": "createur_profil",
+      "patterns": [
+        "Qui est Lokmane ?",
+        "Parle-moi de ton développeur",
+        "Qui est derrière ce site ?",
+        "Qui a fait ce projet ?",
+        "Tu peux me parler de ton auteur ?",
+        "Qui a développé ce chatbot ?",
+        "À propos de l'auteur du site",
+        "Qui est le propriétaire du portfolio ?"
+      ],
+      "responses": [
+        "Ce site est le portfolio de Lokmane Hadj Slimane, étudiant en L3 Intelligence Artificielle à l'Université Côte d'Azur. Il s'intéresse au machine learning, au deep learning et à la data science.",
+        "Lokmane est étudiant en IA et construit des projets de machine learning de bout en bout. Vous trouverez ses projets, son LinkedIn et son GitHub sur la page d'accueil du portfolio."
+      ]
+    },
+    {
+      "tag": "capacites",
+      "patterns": [
+        "Que peux-tu faire ?",
+        "Tu sais faire quoi ?",
+        "À quoi tu sers ?",
+        "Aide-moi",
+        "J'ai besoin d'aide",
+        "Quels sujets connais-tu ?",
+        "De quoi peut-on parler ?",
+        "Quelles sont tes fonctionnalités ?",
+        "Que sais-tu faire ?",
+        "Aide",
+        "Menu",
+        "Liste tes sujets",
+        "Sur quoi peux-tu m'aider ?"
+      ],
+      "responses": [
+        "Je peux parler de programmation, d'IA, de machine learning, d'études et de carrière, de motivation, de sport, de cuisine, de voyages, de musique, de films et de jeux vidéo. Je donne aussi l'heure, la date et des blagues.",
+        "Posez-moi des questions sur l'informatique, l'intelligence artificielle, les études, la productivité ou vos loisirs, ou demandez-moi une blague !"
+      ]
+    },
+    {
+      "tag": "limites",
+      "patterns": [
+        "Tu peux tout faire ?",
+        "Tu es limité ?",
+        "Tu ne connais pas tout ?",
+        "Quelles sont tes limites ?",
+        "Pourquoi tu ne comprends pas tout ?",
+        "Tu es aussi fort que ChatGPT ?",
+        "Tu es comme ChatGPT ?",
+        "Quelle différence avec ChatGPT ?",
+        "Tu peux répondre à tout ?"
+      ],
+      "responses": [
+        "Non : je suis un petit modèle qui reconnaît des intentions et répond avec des textes écrits à l'avance. Je ne suis pas un grand modèle de langage comme ChatGPT, qui génère ses réponses mot par mot.",
+        "Mes connaissances se limitent aux sujets de mon entraînement. Pour tout le reste, je vous le dis honnêtement plutôt que d'inventer."
+      ]
+    },
+    {
+      "tag": "age_bot",
+      "patterns": [
+        "Quel âge as-tu ?",
+        "Tu as quel âge ?",
+        "Tu es né quand ?",
+        "Depuis quand existes-tu ?",
+        "Tu es vieux ?",
+        "C'est quand ton anniversaire ?"
+      ],
+      "responses": [
+        "Je n'ai pas d'âge à proprement parler : je suis un programme entraîné récemment.",
+        "Je suis né à chaque fois que mon entraînement se termine, et je suis donc toujours tout jeune !"
+      ]
+    },
+    {
+      "tag": "langue_bot",
+      "patterns": [
+        "Tu parles quelle langue ?",
+        "Tu parles anglais ?",
+        "Tu comprends l'anglais ?",
+        "Tu parles français ?",
+        "Quelles langues connais-tu ?",
+        "Do you speak English ?"
+      ],
+      "responses": [
+        "Je comprends le français, car mon vocabulaire a été appris à partir de phrases françaises. Je ne suis pas entraîné pour l'anglais.",
+        "Je réponds en français : c'est la langue de mon entraînement."
+      ]
+    },
+    {
+      "tag": "compliment",
+      "patterns": [
+        "Tu es génial",
+        "Bravo",
+        "Tu es intelligent",
+        "Super travail",
+        "Tu es utile",
+        "Bien joué",
+        "Tu es cool",
+        "Excellent",
+        "Tu es très fort",
+        "Tu es impressionnant",
+        "J'adore ce chatbot",
+        "C'est bien fait"
+      ],
+      "responses": [
+        "Merci, c'est gentil !",
+        "Ça fait plaisir, merci !",
+        "Merci ! J'essaie de faire de mon mieux.",
+        "Merci, mon développeur sera content !"
+      ]
+    },
+    {
+      "tag": "frustration",
+      "patterns": [
+        "Tu es nul",
+        "Tu ne sers à rien",
+        "Tu es stupide",
+        "T'es bête",
+        "Tu réponds mal",
+        "Ça ne marche pas",
+        "Tu es inutile",
+        "C'est n'importe quoi",
+        "Tu ne comprends rien"
+      ],
+      "responses": [
+        "Désolé que je ne sois pas à la hauteur. Reformulez votre question, ou tapez « aide » pour voir mes sujets.",
+        "Je suis un petit modèle avec des limites. Essayez de reformuler : je comprends mieux les phrases courtes et claires."
+      ]
+    },
+    {
+      "tag": "incomprehension",
+      "patterns": [
+        "Je n'ai pas compris",
+        "Tu peux répéter ?",
+        "Explique autrement",
+        "Ce n'est pas clair",
+        "Pardon ?",
+        "Peux-tu reformuler ?",
+        "Je ne comprends pas",
+        "Quoi ?",
+        "C'est-à-dire ?",
+        "Tu peux détailler ?",
+        "Peux-tu expliquer plus simplement ?"
+      ],
+      "responses": [
+        "Pardon, je vais essayer de faire plus simple. Pouvez-vous préciser votre question ?",
+        "Dites-moi quelle partie n'est pas claire et je la reprendrai."
+      ]
+    },
+    {
+      "tag": "accord",
+      "patterns": [
+        "D'accord",
+        "Ok",
+        "OK très bien",
+        "Compris",
+        "Ça marche",
+        "Entendu",
+        "Parfait",
+        "Très bien",
+        "Oui d'accord",
+        "Ça roule c'est noté",
+        "Top",
+        "Nickel"
+      ],
+      "responses": [
+        "Parfait !",
+        "Très bien. Autre chose ?",
+        "Entendu ! Je suis là si vous avez une autre question."
+      ]
+    },
+    {
+      "tag": "oui",
+      "patterns": [
+        "Oui",
+        "Ouais",
+        "Bien sûr",
+        "Exactement",
+        "Tout à fait",
+        "Carrément",
+        "Absolument",
+        "Yes"
+      ],
+      "responses": [
+        "Très bien ! Que voulez-vous savoir ?",
+        "D'accord. Dites-m'en plus."
+      ]
+    },
+    {
+      "tag": "non",
+      "patterns": [
+        "Non",
+        "Pas du tout",
+        "Non merci",
+        "Pas vraiment",
+        "Nope",
+        "Jamais",
+        "Pas maintenant"
+      ],
+      "responses": [
+        "D'accord, pas de souci.",
+        "Très bien. Dites-moi si vous changez d'avis."
+      ]
+    },
+    {
+      "tag": "blague",
+      "patterns": [
+        "Raconte-moi une blague",
+        "Fais-moi rire",
+        "Tu connais une blague ?",
+        "Une blague s'il te plaît",
+        "Dis-moi quelque chose de drôle",
+        "Blague",
+        "Une histoire drôle ?",
+        "Je veux rire",
+        "Encore une blague",
+        "Une autre blague",
+        "Amuse-moi"
+      ],
+      "responses": [
+        "Pourquoi les développeurs confondent Halloween et Noël ? Parce que Oct 31 = Dec 25.",
+        "Un SQL entre dans un bar, s'approche de deux tables et demande : « Je peux vous joindre ? »",
+        "Combien de programmeurs faut-il pour changer une ampoule ? Aucun, c'est un problème matériel.",
+        "Mon code ne marche pas, je ne sais pas pourquoi. Mon code marche, je ne sais pas pourquoi.",
+        "Il y a 10 types de personnes : celles qui comprennent le binaire et les autres."
+      ]
+    },
+    {
+      "tag": "heure",
+      "patterns": [
+        "Quelle heure est-il ?",
+        "Il est quelle heure ?",
+        "Donne-moi l'heure",
+        "Tu as l'heure ?",
+        "L'heure s'il te plaît",
+        "Quelle heure il est maintenant ?",
+        "Heure actuelle",
+        "Il est quelle heure maintenant ?",
+        "Dis-moi l'heure"
+      ],
+      "responses": [
+        "Je ne peux pas lire l'heure pour le moment."
+      ]
+    },
+    {
+      "tag": "date",
+      "patterns": [
+        "Quelle est la date aujourd'hui ?",
+        "On est quel jour ?",
+        "Quel jour sommes-nous ?",
+        "Donne-moi la date",
+        "La date du jour",
+        "Nous sommes le combien ?",
+        "C'est quel jour aujourd'hui ?",
+        "Quelle est la date d'aujourd'hui ?",
+        "Date actuelle"
+      ],
+      "responses": [
+        "Je ne peux pas lire la date pour le moment."
+      ]
+    },
+    {
+      "tag": "meteo",
+      "patterns": [
+        "Quel temps fait-il ?",
+        "Quelle est la météo ?",
+        "Va-t-il pleuvoir demain ?",
+        "Il fait chaud ?",
+        "La météo aujourd'hui",
+        "Faut-il prendre un parapluie ?",
+        "Quelle température fait-il ?",
+        "Il va neiger ?",
+        "Quel temps demain ?",
+        "Il fait beau dehors ?"
+      ],
+      "responses": [
+        "Je n'ai pas accès à internet, je ne peux donc pas consulter la météo. Une application météo vous donnera la prévision exacte.",
+        "Je ne connais pas la météo en direct : vérifiez votre application météo avant de sortir."
+      ]
+    },
+    {
+      "tag": "bourse",
+      "patterns": [
+        "Quelles sont mes actions ?",
+        "Quelles actions je possède ?",
+        "Montre mon portefeuille d'actions",
+        "Mon portefeuille boursier",
+        "Montre-moi mes actions",
+        "Affiche mes actions",
+        "Mon portefeuille de bourse",
+        "Liste de mes actions"
+      ],
+      "responses": [
+        "Voici vos actions !"
+      ]
+    },
+    {
+      "tag": "programmation",
+      "patterns": [
+        "C'est quoi la programmation ?",
+        "Qu'est-ce que coder ?",
+        "Parle-moi de programmation",
+        "Qu'est-ce que le développement logiciel ?",
+        "Comment fonctionne un programme ?",
+        "C'est quoi un code informatique ?",
+        "Pourquoi apprendre à programmer ?",
+        "Programmer c'est difficile ?",
+        "Comment débuter en programmation ?"
+      ],
+      "responses": [
+        "Programmer, c'est écrire des instructions qu'un ordinateur exécute pour automatiser des tâches ou résoudre des problèmes.",
+        "Pour débuter : choisissez un langage simple (Python), faites de petits exercices chaque jour, puis un projet personnel. La régularité compte plus que la durée."
+      ]
+    },
+    {
+      "tag": "algorithme",
+      "patterns": [
+        "Qu'est-ce qu'un algorithme ?",
+        "C'est quoi un algorithme ?",
+        "Définition d'un algorithme",
+        "Comment écrire un algorithme ?",
+        "C'est quoi la complexité d'un algorithme ?",
+        "C'est quoi le tri ?",
+        "Qu'est-ce qu'une boucle infinie ?",
+        "Explique la récursivité"
+      ],
+      "responses": [
+        "Un algorithme est une suite d'étapes précises pour résoudre un problème. Un programme en est la traduction dans un langage informatique.",
+        "La complexité mesure comment le temps ou la mémoire d'un algorithme augmente avec la taille des données, notée par exemple O(n) ou O(n²). La récursivité, c'est une fonction qui s'appelle elle-même avec un cas plus simple jusqu'à un cas d'arrêt."
+      ]
+    },
+    {
+      "tag": "variables",
+      "patterns": [
+        "Qu'est-ce qu'une variable ?",
+        "C'est quoi une variable en Python ?",
+        "Types de données en programmation",
+        "C'est quoi un entier ?",
+        "C'est quoi une chaîne de caractères ?",
+        "Qu'est-ce qu'un booléen ?",
+        "Différence entre liste et tuple",
+        "C'est quoi un dictionnaire en Python ?",
+        "Qu'est-ce qu'une liste ?"
+      ],
+      "responses": [
+        "Une variable est un nom qui désigne une valeur en mémoire : par exemple age = 21. Les types courants sont int (entier), float (décimal), str (texte) et bool (vrai ou faux).",
+        "En Python : une liste [1, 2, 3] est modifiable, un tuple (1, 2, 3) ne l'est pas, et un dictionnaire {'clé': valeur} associe des clés à des valeurs."
+      ]
+    },
+    {
+      "tag": "fonctions_boucles",
+      "patterns": [
+        "C'est quoi une fonction ?",
+        "Comment écrire une boucle ?",
+        "Boucle for ou while ?",
+        "Comment définir une fonction en Python ?",
+        "À quoi sert if else ?",
+        "C'est quoi une condition ?",
+        "Comment fonctionne une boucle for ?",
+        "Qu'est-ce qu'un paramètre ?",
+        "C'est quoi return ?"
+      ],
+      "responses": [
+        "Une fonction regroupe du code réutilisable : def addition(a, b): return a + b. Elle prend des paramètres et renvoie une valeur avec return.",
+        "Utilisez for pour parcourir une séquence connue, while pour répéter tant qu'une condition est vraie, et if / elif / else pour choisir entre plusieurs cas."
+      ]
+    },
+    {
+      "tag": "poo",
+      "patterns": [
+        "C'est quoi la programmation orientée objet ?",
+        "Qu'est-ce qu'une classe ?",
+        "C'est quoi un objet en programmation ?",
+        "Explique l'héritage",
+        "Qu'est-ce que l'encapsulation ?",
+        "À quoi sert self en Python ?",
+        "Qu'est-ce qu'une méthode ?",
+        "C'est quoi la POO ?"
+      ],
+      "responses": [
+        "La programmation orientée objet organise le code en classes : une classe est un modèle, un objet en est une instance, avec des attributs (données) et des méthodes (fonctions).",
+        "L'héritage permet à une classe de reprendre celle d'une autre, et self désigne l'objet courant à l'intérieur d'une méthode."
+      ]
+    },
+    {
+      "tag": "debug",
+      "patterns": [
+        "Mon code ne marche pas",
+        "J'ai une erreur dans mon programme",
+        "Comment corriger un bug ?",
+        "Comment déboguer ?",
+        "J'ai une erreur Python",
+        "Que faire en cas d'erreur de code ?",
+        "Mon programme plante",
+        "Comment lire un message d'erreur ?",
+        "C'est quoi un traceback ?",
+        "Pourquoi j'ai une erreur ?"
+      ],
+      "responses": [
+        "Lisez le message d'erreur depuis la dernière ligne : elle donne le type d'erreur et la ligne concernée. Ensuite, isolez le problème avec des print ou un débogueur, et testez de petits morceaux de code.",
+        "Copiez l'erreur complète dans votre recherche, vérifiez les noms de variables, l'indentation et les types. La plupart des bugs viennent d'une faute de frappe ou d'une mauvaise hypothèse sur les données."
+      ]
+    },
+    {
+      "tag": "python",
+      "patterns": [
+        "C'est quoi Python ?",
+        "Parle-moi de Python",
+        "Pourquoi apprendre Python ?",
+        "Python est-il facile ?",
+        "Quel est le meilleur langage pour débuter ?",
+        "Python ou Java ?",
+        "À quoi sert Python ?",
+        "Pourquoi Python pour l'IA ?",
+        "Comment installer Python ?",
+        "Quelle version de Python utiliser ?",
+        "Je veux apprendre à programmer en Python",
+        "Comment apprendre Python ?",
+        "Par où commencer avec Python ?",
+        "Python c'est bien pour débuter ?",
+        "Comment progresser en Python ?"
+      ],
+      "responses": [
+        "Python est un langage simple à lire et très polyvalent. C'est la référence en IA grâce à NumPy, pandas, scikit-learn et PyTorch.",
+        "Python est idéal pour débuter : syntaxe claire, énorme communauté, et omniprésent en data science et en machine learning. Installez-le depuis python.org et utilisez une version récente."
+      ]
+    },
+    {
+      "tag": "autres_langages",
+      "patterns": [
+        "Quels langages apprendre ?",
+        "C'est quoi JavaScript ?",
+        "C'est quoi le HTML ?",
+        "À quoi sert le CSS ?",
+        "Parle-moi de Java",
+        "Parle-moi du C++",
+        "Parle-moi de SQL",
+        "C'est quoi le langage C ?",
+        "Quel langage pour le web ?",
+        "JavaScript ou Python ?"
+      ],
+      "responses": [
+        "Le web repose sur HTML (structure), CSS (style) et JavaScript (comportement). SQL sert à interroger des bases de données, Java et C++ à des applications performantes, et Python à la data science et à l'IA.",
+        "Pour l'IA, Python est le plus utile ; SQL est très recommandé pour la data ; JavaScript vous permet de créer des interfaces web comme ce site."
+      ]
+    },
+    {
+      "tag": "vscode_outils",
+      "patterns": [
+        "Comment utiliser VS Code ?",
+        "C'est quoi un IDE ?",
+        "Quel éditeur de code choisir ?",
+        "Comment exécuter un fichier Python ?",
+        "C'est quoi le terminal ?",
+        "Comment installer une bibliothèque Python ?",
+        "C'est quoi pip ?",
+        "C'est quoi un environnement virtuel ?",
+        "Comment lancer mon script ?",
+        "Qu'est-ce que Jupyter ?"
+      ],
+      "responses": [
+        "VS Code est un éditeur de code gratuit. Pour lancer un script : ouvrez le terminal, placez-vous dans le dossier et tapez python mon_fichier.py.",
+        "pip installe les bibliothèques Python (pip install nom). Un environnement virtuel (python -m venv .venv) isole les dépendances d'un projet. Jupyter permet d'écrire du code par cellules, pratique pour la data science."
+      ]
+    },
+    {
+      "tag": "git_github",
+      "patterns": [
+        "C'est quoi GitHub ?",
+        "À quoi sert Git ?",
+        "Comment publier mon code ?",
+        "Comment faire un commit ?",
+        "Qu'est-ce qu'un dépôt ?",
+        "Comment créer un portfolio GitHub ?",
+        "Comment utiliser Git ?",
+        "Qu'est-ce qu'un README ?",
+        "C'est quoi une branche Git ?",
+        "Comment faire une pull request ?",
+        "Différence entre Git et GitHub"
+      ],
+      "responses": [
+        "Git est un outil de gestion de versions ; GitHub est une plateforme qui héberge vos dépôts Git et permet de montrer vos projets.",
+        "Un bon README explique le problème, les données, la méthode, les résultats et comment relancer le projet. Les commandes de base : git add, git commit, git push."
+      ]
+    },
+    {
+      "tag": "api_web",
+      "patterns": [
+        "C'est quoi une API ?",
+        "Qu'est-ce qu'un serveur web ?",
+        "Comment fonctionne internet ?",
+        "C'est quoi le HTTP ?",
+        "Qu'est-ce que le front-end ?",
+        "Qu'est-ce que le back-end ?",
+        "C'est quoi Flask ?",
+        "C'est quoi FastAPI ?",
+        "Comment créer un site web ?",
+        "C'est quoi un framework ?"
+      ],
+      "responses": [
+        "Une API est une interface qui permet à deux programmes de communiquer, par exemple en envoyant des requêtes HTTP. FastAPI et Flask permettent d'en créer en Python.",
+        "Le front-end est la partie visible dans le navigateur (HTML, CSS, JavaScript), le back-end tourne sur un serveur (logique, base de données). Pour un site simple, GitHub Pages suffit."
+      ]
+    },
+    {
+      "tag": "bases_de_donnees",
+      "patterns": [
+        "C'est quoi une base de données ?",
+        "Qu'est-ce que SQL ?",
+        "Comment faire une requête SQL ?",
+        "C'est quoi SELECT ?",
+        "Différence entre SQL et NoSQL",
+        "C'est quoi une clé primaire ?",
+        "À quoi sert une jointure ?",
+        "C'est quoi PostgreSQL ?"
+      ],
+      "responses": [
+        "Une base de données stocke des informations de façon organisée. SQL permet de les interroger, par exemple : SELECT nom FROM clients WHERE ville = 'Nice';",
+        "Une clé primaire identifie chaque ligne d'une table, et une jointure (JOIN) combine plusieurs tables. Les bases NoSQL (MongoDB) stockent des documents plus flexibles."
+      ]
+    },
+    {
+      "tag": "linux_terminal",
+      "patterns": [
+        "C'est quoi Linux ?",
+        "Commandes de base du terminal",
+        "Comment naviguer dans le terminal ?",
+        "C'est quoi cd ?",
+        "Comment créer un dossier en ligne de commande ?",
+        "Que fait la commande ls ?",
+        "C'est quoi bash ?",
+        "Comment utiliser la ligne de commande ?"
+      ],
+      "responses": [
+        "Quelques commandes essentielles : cd (changer de dossier), ls (lister), mkdir (créer un dossier), pwd (afficher le dossier courant). Sous Windows : dir au lieu de ls.",
+        "Linux est un système d'exploitation libre très utilisé sur les serveurs et en IA. Savoir utiliser le terminal est une compétence très utile."
+      ]
+    },
+    {
+      "tag": "cybersecurite",
+      "patterns": [
+        "Comment créer un mot de passe sécurisé ?",
+        "C'est quoi la cybersécurité ?",
+        "Qu'est-ce que le phishing ?",
+        "Comment protéger mes données ?",
+        "C'est quoi un VPN ?",
+        "Comment éviter les arnaques en ligne ?",
+        "C'est quoi l'authentification à deux facteurs ?",
+        "Comment sécuriser mon compte ?"
+      ],
+      "responses": [
+        "Un bon mot de passe est long (12 caractères ou plus), unique pour chaque site, et géré par un gestionnaire de mots de passe. Activez aussi l'authentification à deux facteurs.",
+        "Le phishing est un faux message qui imite un site connu pour voler vos identifiants. Vérifiez toujours l'adresse de l'expéditeur et ne cliquez pas sur les liens suspects."
+      ]
+    },
+    {
+      "tag": "ia",
+      "patterns": [
+        "C'est quoi l'intelligence artificielle ?",
+        "Qu'est-ce que l'IA ?",
+        "Explique-moi l'IA",
+        "Définition de l'intelligence artificielle",
+        "L'IA va-t-elle remplacer les humains ?",
+        "Comment fonctionne l'IA ?",
+        "Parle-moi d'intelligence artificielle",
+        "À quoi sert l'IA ?",
+        "Histoire de l'IA",
+        "Quels sont les domaines de l'IA ?"
+      ],
+      "responses": [
+        "L'intelligence artificielle regroupe les techniques qui permettent à une machine d'accomplir des tâches associées à l'intelligence humaine : comprendre le langage, reconnaître des images, prendre des décisions.",
+        "L'IA est un vaste domaine. Le machine learning, qui apprend à partir de données, en est aujourd'hui la branche la plus utilisée. Elle transforme les métiers plus qu'elle ne les remplace entièrement."
+      ]
+    },
+    {
+      "tag": "machine_learning",
+      "patterns": [
+        "C'est quoi le machine learning ?",
+        "Qu'est-ce que l'apprentissage automatique ?",
+        "Explique le machine learning",
+        "Quels sont les types de machine learning ?",
+        "Comment un modèle apprend-il ?",
+        "C'est quoi un modèle prédictif ?",
+        "C'est quoi un jeu d'entraînement ?",
+        "Comment fonctionne un modèle de machine learning ?",
+        "Qu'est-ce que l'entraînement d'un modèle ?"
+      ],
+      "responses": [
+        "Le machine learning permet à un modèle d'apprendre des règles à partir d'exemples plutôt que d'être programmé à la main. On sépare les données en jeu d'entraînement (pour apprendre) et jeu de test (pour évaluer).",
+        "Il existe trois grandes familles : supervisé (on connaît la réponse), non supervisé (on cherche des structures) et par renforcement (apprentissage par essais et récompenses)."
+      ]
+    },
+    {
+      "tag": "supervise_non_supervise",
+      "patterns": [
+        "Différence entre supervisé et non supervisé",
+        "C'est quoi l'apprentissage supervisé ?",
+        "C'est quoi l'apprentissage non supervisé ?",
+        "Qu'est-ce que le clustering ?",
+        "C'est quoi K-Means ?",
+        "C'est quoi une régression ?",
+        "C'est quoi une classification ?",
+        "Régression ou classification ?",
+        "C'est quoi la régression logistique ?"
+      ],
+      "responses": [
+        "En supervisé, chaque exemple a une réponse connue : régression (prédire un nombre, comme un prix) ou classification (prédire une catégorie, comme spam ou non). En non supervisé, il n'y a pas de réponse : on cherche des groupes, comme avec K-Means.",
+        "K-Means regroupe les points autour de k centres qu'il déplace jusqu'à stabilisation. La régression logistique, malgré son nom, est un modèle de classification."
+      ]
+    },
+    {
+      "tag": "surapprentissage",
+      "patterns": [
+        "C'est quoi le surapprentissage ?",
+        "Qu'est-ce que l'overfitting ?",
+        "Mon modèle est trop bon sur l'entraînement",
+        "Comment éviter l'overfitting ?",
+        "C'est quoi la régularisation ?",
+        "C'est quoi le dropout ?",
+        "Pourquoi mon modèle ne généralise pas ?",
+        "C'est quoi le biais et la variance ?",
+        "Qu'est-ce que le sous-apprentissage ?",
+        "Comment éviter que mon modèle sur-apprenne ?",
+        "Mon modèle apprend par cœur",
+        "Mon modèle a un bon score train mais mauvais test",
+        "Comment réduire le surapprentissage ?",
+        "Mon modèle ne généralise pas bien",
+        "Comment limiter l'overfitting ?"
+      ],
+      "responses": [
+        "Le surapprentissage arrive quand un modèle mémorise le jeu d'entraînement au lieu de généraliser : score excellent à l'entraînement, mauvais sur le test.",
+        "Pour l'éviter : plus de données, un modèle plus simple, la régularisation, le dropout, la validation croisée et l'arrêt précoce. Le sous-apprentissage est le problème inverse : le modèle est trop simple."
+      ]
+    },
+    {
+      "tag": "metriques",
+      "patterns": [
+        "Quelles métriques pour évaluer un modèle ?",
+        "C'est quoi le R² ?",
+        "C'est quoi l'accuracy ?",
+        "Qu'est-ce que la matrice de confusion ?",
+        "C'est quoi la précision et le rappel ?",
+        "C'est quoi le F1-score ?",
+        "Qu'est-ce que le RMSE ?",
+        "Comment mesurer la performance d'un modèle ?",
+        "C'est quoi l'erreur quadratique moyenne ?",
+        "Quelle métrique utiliser pour la régression ?",
+        "Quelle métrique choisir ?",
+        "Comment évaluer mon modèle de classification ?",
+        "Comment calculer la précision d'un modèle ?",
+        "Comment interpréter le R² ?",
+        "Quel score utiliser pour comparer mes modèles ?",
+        "Explique la matrice de confusion"
+      ],
+      "responses": [
+        "En régression : R² (part de variance expliquée), RMSE et MAE (erreur moyenne). En classification : accuracy (part de bonnes prédictions), précision, rappel, F1-score et matrice de confusion.",
+        "Sur des classes déséquilibrées, l'accuracy peut tromper : préférez le F1-score ou le rappel."
+      ]
+    },
+    {
+      "tag": "validation",
+      "patterns": [
+        "C'est quoi la validation croisée ?",
+        "Pourquoi séparer train et test ?",
+        "Comment choisir les hyperparamètres ?",
+        "C'est quoi GridSearchCV ?",
+        "C'est quoi un hyperparamètre ?",
+        "Qu'est-ce que le jeu de validation ?",
+        "C'est quoi le data leakage ?",
+        "Comment éviter la fuite de données ?"
+      ],
+      "responses": [
+        "On sépare train et test pour évaluer le modèle sur des données jamais vues. La validation croisée répète l'entraînement sur plusieurs découpages pour une estimation plus fiable. GridSearchCV teste automatiquement plusieurs combinaisons d'hyperparamètres.",
+        "La fuite de données arrive quand de l'information du test influence l'entraînement (par exemple un StandardScaler ajusté sur toutes les données). Ajustez toujours les transformations sur le jeu d'entraînement seulement."
+      ]
+    },
+    {
+      "tag": "features",
+      "patterns": [
+        "C'est quoi le feature engineering ?",
+        "Comment préparer les données ?",
+        "Comment gérer les valeurs manquantes ?",
+        "Pourquoi normaliser les données ?",
+        "C'est quoi le one-hot encoding ?",
+        "C'est quoi la standardisation ?",
+        "Comment nettoyer un jeu de données ?",
+        "C'est quoi une variable catégorielle ?",
+        "Qu'est-ce qu'une valeur aberrante ?",
+        "Comment nettoyer mes données ?",
+        "Comment préparer mon jeu de données ?",
+        "Comment traiter les valeurs manquantes ?"
+      ],
+      "responses": [
+        "Le feature engineering consiste à créer ou transformer des variables pour aider le modèle : logarithme pour les valeurs très asymétriques, ratios, encodage one-hot des catégories.",
+        "Les valeurs manquantes peuvent être supprimées ou remplacées (moyenne, médiane). La standardisation met les variables à la même échelle, ce qui aide notamment les réseaux de neurones et les modèles linéaires."
+      ]
+    },
+    {
+      "tag": "bibliotheques_data",
+      "patterns": [
+        "C'est quoi pandas ?",
+        "C'est quoi NumPy ?",
+        "À quoi sert scikit-learn ?",
+        "C'est quoi Matplotlib ?",
+        "Qu'est-ce que Seaborn ?",
+        "Quelles bibliothèques pour la data science ?",
+        "Comment lire un fichier CSV ?",
+        "C'est quoi un DataFrame ?",
+        "Comment faire un graphique en Python ?"
+      ],
+      "responses": [
+        "NumPy calcule sur des tableaux, pandas manipule des tableaux de données (DataFrame), Matplotlib et Seaborn tracent des graphiques, et scikit-learn fournit les modèles de machine learning classiques.",
+        "Pour lire un CSV : data = pd.read_csv('fichier.csv'). Un DataFrame est un tableau avec des colonnes nommées, comme une feuille Excel."
+      ]
+    },
+    {
+      "tag": "modeles_classiques",
+      "patterns": [
+        "C'est quoi une Random Forest ?",
+        "Qu'est-ce qu'un arbre de décision ?",
+        "C'est quoi la régression linéaire ?",
+        "C'est quoi XGBoost ?",
+        "Qu'est-ce que le gradient boosting ?",
+        "C'est quoi un SVM ?",
+        "Quel modèle choisir ?",
+        "C'est quoi KNN ?",
+        "Quel algorithme de machine learning utiliser ?",
+        "Quel est le meilleur modèle pour des données tabulaires ?",
+        "Quel modèle pour un tableau de données ?",
+        "Quel modèle choisir pour mon projet ?",
+        "Quel est le meilleur algorithme de machine learning ?",
+        "Random Forest ou régression linéaire ?"
+      ],
+      "responses": [
+        "La régression linéaire est le modèle de base. Un arbre de décision pose une suite de questions oui/non ; une Random Forest combine beaucoup d'arbres, ce qui la rend plus stable. Le gradient boosting (XGBoost, LightGBM) est souvent excellent sur les données tabulaires.",
+        "Commencez par un modèle simple comme référence, puis essayez des modèles plus complexes et comparez-les avec les mêmes métriques sur le même jeu de test."
+      ]
+    },
+    {
+      "tag": "deep_learning",
+      "patterns": [
+        "C'est quoi le deep learning ?",
+        "Qu'est-ce qu'un réseau de neurones ?",
+        "Explique les réseaux de neurones",
+        "C'est quoi une fonction d'activation ?",
+        "Qu'est-ce que la rétropropagation ?",
+        "Parle-moi de l'apprentissage profond",
+        "Comment fonctionne un neurone artificiel ?",
+        "C'est quoi une couche cachée ?",
+        "C'est quoi la descente de gradient ?",
+        "Qu'est-ce qu'un optimiseur ?",
+        "Comment fonctionne un réseau de neurones ?",
+        "Comment un réseau de neurones apprend-il ?"
+      ],
+      "responses": [
+        "Le deep learning utilise des réseaux de neurones à plusieurs couches. Chaque couche transforme les données, et l'entraînement ajuste les poids par rétropropagation du gradient.",
+        "Un neurone calcule une somme pondérée de ses entrées puis applique une fonction d'activation (ReLU, sigmoïde). La descente de gradient modifie les poids pour réduire l'erreur ; Adam est l'optimiseur le plus courant."
+      ]
+    },
+    {
+      "tag": "pytorch_tensorflow",
+      "patterns": [
+        "Qu'est-ce que PyTorch ?",
+        "C'est quoi TensorFlow ?",
+        "PyTorch ou TensorFlow ?",
+        "Qu'est-ce que Keras ?",
+        "C'est quoi un tenseur ?",
+        "Comment entraîner un réseau avec PyTorch ?",
+        "À quoi sert une DataLoader ?",
+        "C'est quoi CUDA ?",
+        "Comment utiliser un GPU ?"
+      ],
+      "responses": [
+        "PyTorch est une bibliothèque Python pour construire et entraîner des réseaux de neurones, très utilisée en recherche et en industrie. TensorFlow/Keras est l'autre grande option. Pour apprendre, PyTorch est un excellent choix.",
+        "Un tenseur est un tableau multidimensionnel. Une boucle d'entraînement PyTorch fait : prédiction, calcul de la perte, loss.backward(), optimizer.step(). Un GPU (via CUDA) accélère fortement les calculs."
+      ]
+    },
+    {
+      "tag": "cnn_vision",
+      "patterns": [
+        "C'est quoi un CNN ?",
+        "Qu'est-ce que la vision par ordinateur ?",
+        "Comment une IA reconnaît une image ?",
+        "C'est quoi la convolution ?",
+        "C'est quoi MNIST ?",
+        "C'est quoi la détection d'objets ?",
+        "Qu'est-ce que la classification d'images ?",
+        "C'est quoi YOLO ?",
+        "Quelle est la différence entre un CNN et un transformer ?",
+        "Comment fonctionne un réseau convolutif ?",
+        "Comment reconnaître des images avec l'IA ?",
+        "Comment classer des images ?"
+      ],
+      "responses": [
+        "Un réseau convolutif (CNN) applique des filtres qui détectent des motifs (bords, formes) dans les images, puis les combine couche après couche. C'est la base de la vision par ordinateur.",
+        "MNIST est un jeu de chiffres écrits à la main, idéal pour débuter. La détection d'objets (par exemple YOLO) trouve et localise plusieurs objets dans une image."
+      ]
+    },
+    {
+      "tag": "nlp_transformers",
+      "patterns": [
+        "C'est quoi le NLP ?",
+        "Qu'est-ce que le traitement du langage naturel ?",
+        "C'est quoi un transformer ?",
+        "Qu'est-ce que l'attention en IA ?",
+        "C'est quoi un embedding ?",
+        "C'est quoi la tokenisation ?",
+        "Comment une IA comprend le texte ?",
+        "C'est quoi BERT ?",
+        "Qu'est-ce qu'un modèle de langage ?"
+      ],
+      "responses": [
+        "Le NLP (traitement du langage naturel) permet aux machines de comprendre et produire du texte. Les textes sont découpés en tokens puis représentés par des vecteurs numériques appelés embeddings.",
+        "L'architecture Transformer repose sur le mécanisme d'attention : chaque mot pondère l'importance des autres mots du texte. Elle est à la base des modèles comme BERT et des grands modèles de langage."
+      ]
+    },
+    {
+      "tag": "llm_genai",
+      "patterns": [
+        "C'est quoi un LLM ?",
+        "Qu'est-ce qu'un grand modèle de langage ?",
+        "Comment fonctionne ChatGPT ?",
+        "Parle-moi de l'IA générative",
+        "Explique l'IA générative",
+        "C'est quoi une hallucination en IA ?",
+        "C'est quoi le fine-tuning ?",
+        "C'est quoi le prompt engineering ?",
+        "Comment bien écrire un prompt ?",
+        "C'est quoi un token ?"
+      ],
+      "responses": [
+        "Un LLM est un grand modèle de langage, basé sur l'architecture Transformer, entraîné à prédire le mot suivant sur d'énormes quantités de texte. L'IA générative produit du contenu nouveau : texte, image, code, audio.",
+        "Une hallucination est une réponse fausse présentée avec assurance. Pour de bons prompts : soyez précis, donnez le contexte et le format voulu, et vérifiez toujours les faits importants. Le fine-tuning adapte un modèle existant à une tâche précise."
+      ]
+    },
+    {
+      "tag": "rag_agents",
+      "patterns": [
+        "C'est quoi le RAG ?",
+        "Qu'est-ce qu'un agent IA ?",
+        "C'est quoi une base vectorielle ?",
+        "Comment faire un chatbot avec mes documents ?",
+        "C'est quoi LangChain ?",
+        "Qu'est-ce que l'IA agentique ?",
+        "Comment connecter un LLM à des outils ?",
+        "C'est quoi la recherche sémantique ?"
+      ],
+      "responses": [
+        "Le RAG consiste à chercher des documents pertinents (grâce à des embeddings et une base vectorielle), puis à les donner au modèle pour que ses réponses s'appuient sur des sources précises.",
+        "Un agent IA est un modèle qui peut planifier et appeler des outils (recherche, calcul, API) pour accomplir une tâche en plusieurs étapes."
+      ]
+    },
+    {
+      "tag": "renforcement",
+      "patterns": [
+        "C'est quoi l'apprentissage par renforcement ?",
+        "Comment une IA apprend à jouer ?",
+        "Qu'est-ce qu'un agent et un environnement ?",
+        "C'est quoi une récompense en IA ?",
+        "C'est quoi le Q-learning ?",
+        "Comment AlphaGo a-t-il appris ?"
+      ],
+      "responses": [
+        "Dans l'apprentissage par renforcement, un agent agit dans un environnement et reçoit des récompenses ; il apprend une stratégie qui maximise la récompense cumulée. C'est utilisé pour les jeux, la robotique et l'optimisation.",
+        "Le Q-learning estime la valeur de chaque action dans chaque situation. Des systèmes comme AlphaGo combinent renforcement et réseaux de neurones profonds."
+      ]
+    },
+    {
+      "tag": "mlops",
+      "patterns": [
+        "C'est quoi le MLOps ?",
+        "Comment déployer un modèle ?",
+        "C'est quoi Docker ?",
+        "Comment mettre un modèle en production ?",
+        "C'est quoi un pipeline de données ?",
+        "C'est quoi le CI/CD ?",
+        "Comment suivre mes expériences ?",
+        "C'est quoi MLflow ?",
+        "Qu'est-ce que le cloud ?",
+        "Que faire pour déployer mon modèle en ligne ?",
+        "Comment mettre mon modèle en ligne ?",
+        "Comment héberger mon modèle ?",
+        "Comment rendre mon modèle accessible ?",
+        "Comment passer du notebook à la production ?"
+      ],
+      "responses": [
+        "Le MLOps regroupe les pratiques pour entraîner, déployer et surveiller des modèles en production : versionnage du code et des données, tests, conteneurs (Docker), pipelines automatisés et suivi des performances.",
+        "Pour déployer : exposez le modèle derrière une API (FastAPI), mettez-le dans un conteneur Docker, puis hébergez-le sur un service cloud. MLflow permet de suivre vos expériences."
+      ]
+    },
+    {
+      "tag": "data_science",
+      "patterns": [
+        "C'est quoi la data science ?",
+        "Qu'est-ce qu'un data scientist ?",
+        "Différence entre data scientist et data analyst",
+        "Comment analyser des données ?",
+        "C'est quoi le big data ?",
+        "Où trouver des jeux de données ?",
+        "C'est quoi Kaggle ?",
+        "C'est quoi un notebook ?",
+        "C'est quoi la data visualisation ?"
+      ],
+      "responses": [
+        "La data science extrait des connaissances des données : collecte, nettoyage, analyse, modélisation et communication des résultats. Le data analyst se concentre sur l'analyse et les tableaux de bord, le data scientist sur la modélisation.",
+        "Kaggle propose des jeux de données et des compétitions, idéal pour s'entraîner. D'autres sources : UCI Machine Learning Repository, data.gouv.fr, Hugging Face Datasets."
+      ]
+    },
+    {
+      "tag": "ethique_ia",
+      "patterns": [
+        "C'est quoi l'éthique de l'IA ?",
+        "Qu'est-ce que le biais en IA ?",
+        "L'IA est-elle dangereuse ?",
+        "Comment protéger la vie privée en IA ?",
+        "C'est quoi le RGPD ?",
+        "Peut-on faire confiance à l'IA ?",
+        "C'est quoi l'IA responsable ?",
+        "Problèmes de l'IA",
+        "Qu'est-ce que l'explicabilité ?"
+      ],
+      "responses": [
+        "Un biais en IA vient souvent des données : si elles reflètent des inégalités, le modèle les reproduit. L'IA responsable implique des données de qualité, des tests d'équité, de la transparence et le respect de la vie privée (RGPD en Europe).",
+        "L'IA est un outil puissant : elle comporte des risques (erreurs, biais, usage malveillant) qu'on réduit par l'évaluation, la supervision humaine et l'explicabilité."
+      ]
+    },
+    {
+      "tag": "maths_ia",
+      "patterns": [
+        "Quelles maths pour l'IA ?",
+        "Faut-il être bon en maths pour le machine learning ?",
+        "Je dois réviser quoi en maths ?",
+        "Quelles maths apprendre pour le deep learning ?",
+        "Les maths sont-elles indispensables en IA ?",
+        "Par où commencer en maths pour l'IA ?"
+      ],
+      "responses": [
+        "Pour l'IA, les bases utiles sont : algèbre linéaire (vecteurs, matrices), probabilités et statistiques, et analyse (dérivées, gradient). Pas besoin d'être un génie : une bonne compréhension des concepts suffit pour débuter.",
+        "Commencez par les statistiques descriptives, les matrices et les dérivées, puis appliquez-les en Python. Les vidéos de 3Blue1Brown sont un excellent point de départ."
+      ]
+    },
+    {
+      "tag": "algebre",
+      "patterns": [
+        "C'est quoi une matrice ?",
+        "Qu'est-ce qu'un vecteur ?",
+        "C'est quoi l'algèbre linéaire ?",
+        "Comment multiplier deux matrices ?",
+        "C'est quoi un produit scalaire ?",
+        "C'est quoi une valeur propre ?",
+        "À quoi servent les matrices en IA ?"
+      ],
+      "responses": [
+        "Un vecteur est une liste de nombres ; une matrice est un tableau de nombres. En IA, les données et les poids des réseaux de neurones sont stockés sous forme de matrices, et un réseau multiplie des matrices à chaque couche.",
+        "Le produit scalaire de deux vecteurs mesure leur ressemblance : c'est la base du calcul d'un neurone et de l'attention dans les Transformers."
+      ]
+    },
+    {
+      "tag": "statistiques",
+      "patterns": [
+        "C'est quoi la moyenne ?",
+        "C'est quoi l'écart-type ?",
+        "Qu'est-ce que la médiane ?",
+        "C'est quoi une probabilité ?",
+        "Qu'est-ce que la loi normale ?",
+        "C'est quoi la corrélation ?",
+        "Qu'est-ce qu'une variance ?",
+        "Qu'est-ce que le théorème de Bayes ?",
+        "Différence entre corrélation et causalité"
+      ],
+      "responses": [
+        "La moyenne résume les valeurs, la médiane est la valeur centrale (moins sensible aux valeurs extrêmes), et l'écart-type mesure la dispersion autour de la moyenne.",
+        "Corrélation ne veut pas dire causalité : deux variables peuvent évoluer ensemble sans que l'une cause l'autre. Le théorème de Bayes permet de mettre à jour une probabilité quand on obtient de nouvelles informations."
+      ]
+    },
+    {
+      "tag": "gradient_derivee",
+      "patterns": [
+        "Qu'est-ce que le gradient ?",
+        "C'est quoi une dérivée ?",
+        "À quoi sert la dérivée en IA ?",
+        "C'est quoi un minimum local ?",
+        "Qu'est-ce que le taux d'apprentissage ?",
+        "C'est quoi le learning rate ?",
+        "Comment fonctionne la descente de gradient ?"
+      ],
+      "responses": [
+        "La dérivée mesure comment une fonction change quand on modifie son entrée. Le gradient indique dans quelle direction un paramètre doit changer pour réduire l'erreur : c'est le moteur de l'entraînement des réseaux de neurones.",
+        "Le learning rate est la taille du pas : trop grand, l'entraînement diverge ; trop petit, il est très lent."
+      ]
+    },
+    {
+      "tag": "ressources",
+      "patterns": [
+        "Où apprendre à coder ?",
+        "Comment apprendre la programmation ?",
+        "Meilleures ressources pour apprendre",
+        "Tu peux me conseiller des cours ?",
+        "Où apprendre le machine learning ?",
+        "Conseille-moi des formations",
+        "Quels cours en ligne suivre ?",
+        "Comment apprendre l'IA ?",
+        "Quels livres lire en IA ?",
+        "Des chaînes YouTube pour apprendre ?"
+      ],
+      "responses": [
+        "Pour débuter : la documentation officielle de Python, les cours gratuits de fast.ai et Kaggle Learn, et le cours de Machine Learning d'Andrew Ng. Pour les maths, les vidéos de 3Blue1Brown.",
+        "Le plus efficace reste de pratiquer : choisissez un petit projet, réalisez-le de bout en bout et publiez-le sur GitHub. Côté livres, « Hands-On Machine Learning » d'Aurélien Géron est une référence en français."
+      ]
+    },
+    {
+      "tag": "projets_ia",
+      "patterns": [
+        "Quels projets IA faire ?",
+        "Idée de projet en machine learning",
+        "Que puis-je construire pour mon portfolio ?",
+        "Donne-moi une idée de projet",
+        "Je cherche un projet de data science",
+        "Quel projet pour progresser ?",
+        "Un projet pour débutant en IA ?",
+        "Idée de projet deep learning",
+        "Un projet original en IA ?"
+      ],
+      "responses": [
+        "Quelques idées : prédiction de prix immobiliers, classification de chiffres écrits à la main (MNIST), détection de spam, prédiction de résultats sportifs, recommandation de films, ou un chatbot comme celui-ci.",
+        "Choisissez un jeu de données public (Kaggle), comparez plusieurs modèles, expliquez vos choix et vos limites : c'est ce qui compte pour un recruteur."
+      ]
+    },
+    {
+      "tag": "carriere",
+      "patterns": [
+        "Quels métiers dans l'IA ?",
+        "Comment devenir data scientist ?",
+        "Quelles compétences pour travailler dans l'IA ?",
+        "Parle-moi des métiers de la data",
+        "Conseils de carrière en IA",
+        "C'est quoi un ingénieur machine learning ?",
+        "Comment décrocher un emploi en IA ?",
+        "Quelles compétences sont recherchées ?",
+        "Que font les ingénieurs IA ?"
+      ],
+      "responses": [
+        "Les métiers principaux : data scientist, ingénieur machine learning, data analyst, ingénieur data, ingénieur MLOps, chercheur en IA. Les bases attendues : Python, statistiques, ML, SQL et des projets concrets sur GitHub.",
+        "Les compétences qui font la différence : bases solides en maths et en code, projets documentés, notions de déploiement (API, Docker) et bonne communication."
+      ]
+    },
+    {
+      "tag": "stage_alternance",
+      "patterns": [
+        "Comment trouver un stage en IA ?",
+        "Comment trouver une alternance ?",
+        "Où chercher un stage ?",
+        "Comment postuler à un stage ?",
+        "Quand chercher un stage ?",
+        "Comment écrire une lettre de motivation ?",
+        "Comment avoir un stage en data science ?",
+        "Quelles entreprises recrutent en IA ?"
+      ],
+      "responses": [
+        "Pour un stage : un CV clair d'une page, un GitHub soigné avec quelques projets bien documentés, un profil LinkedIn à jour. Postulez tôt, contactez directement des équipes et des laboratoires, et utilisez les offres de votre école ou université.",
+        "Dans une lettre de motivation, expliquez en quelques lignes pourquoi cette entreprise, ce que vous savez faire (avec un exemple de projet) et ce que vous souhaitez apprendre."
+      ]
+    },
+    {
+      "tag": "cv_linkedin",
+      "patterns": [
+        "Comment faire un bon CV ?",
+        "Comment améliorer mon CV ?",
+        "Comment optimiser mon profil LinkedIn ?",
+        "Que mettre sur mon CV ?",
+        "Comment faire un portfolio ?",
+        "Quoi mettre dans mon profil GitHub ?",
+        "Faut-il un CV d'une page ?",
+        "Comment présenter mes projets ?"
+      ],
+      "responses": [
+        "Un bon CV tient sur une page, met en avant formation, projets et compétences, et chiffre les résultats (« précision de 92 % sur… »). Ajoutez les liens vers GitHub et LinkedIn.",
+        "Sur LinkedIn : photo soignée, titre clair (« Étudiant en IA – Machine Learning »), un résumé court, vos projets et un lien vers votre portfolio."
+      ]
+    },
+    {
+      "tag": "entretien",
+      "patterns": [
+        "Comment préparer un entretien ?",
+        "Questions d'entretien en data science",
+        "Comment réussir un entretien technique ?",
+        "Que demander à la fin d'un entretien ?",
+        "Comment présenter mes projets en entretien ?",
+        "Je stresse pour mon entretien",
+        "Comment se présenter en entretien ?"
+      ],
+      "responses": [
+        "Préparez une présentation de 2 minutes de votre parcours, 2 ou 3 projets expliqués en détail (problème, méthode, résultats, limites) et révisez les bases : statistiques, ML, SQL et Python.",
+        "En entretien technique, expliquez votre raisonnement à voix haute, posez des questions de clarification et n'hésitez pas à dire que vous ne savez pas, puis à proposer comment vous chercheriez."
+      ]
+    },
+    {
+      "tag": "etudes",
+      "patterns": [
+        "Quelles études pour faire de l'IA ?",
+        "École d'ingénieurs ou master ?",
+        "Comment choisir mon master ?",
+        "Conseils pour mes études en informatique",
+        "Comment réussir ma licence ?",
+        "Parle-moi des études en intelligence artificielle",
+        "Faut-il faire une école d'ingénieurs ?",
+        "Comment préparer mon dossier de master ?",
+        "Quelle formation après une licence ?",
+        "Université ou école d'ingénieurs ?"
+      ],
+      "responses": [
+        "Un Master en IA ou une école d'ingénieurs sont de bonnes voies. Regardez le contenu des cours, les stages, les partenariats avec les entreprises et la qualité de la recherche.",
+        "Pour un bon dossier : de bonnes notes en maths et en informatique, des projets personnels, un stage si possible, et une lettre de motivation précise."
+      ]
+    },
+    {
+      "tag": "langues_soft",
+      "patterns": [
+        "Faut-il parler anglais en IA ?",
+        "Comment progresser en anglais ?",
+        "Quelles soft skills développer ?",
+        "Comment travailler en équipe ?",
+        "Comment mieux communiquer ?",
+        "Les compétences humaines comptent-elles ?",
+        "Comment améliorer mon anglais technique ?"
+      ],
+      "responses": [
+        "L'anglais est indispensable : la documentation, les articles de recherche et les outils sont en anglais. Lisez la documentation en anglais, regardez des cours en anglais et écrivez vos README en anglais.",
+        "Les soft skills (communication, travail en équipe, curiosité, rigueur) comptent autant que la technique : savoir expliquer un modèle simplement est très valorisé."
+      ]
+    },
+    {
+      "tag": "veille_recherche",
+      "patterns": [
+        "Comment suivre l'actualité de l'IA ?",
+        "Comment lire un article scientifique ?",
+        "C'est quoi arXiv ?",
+        "Où trouver des articles de recherche ?",
+        "C'est quoi Hugging Face ?",
+        "Comment faire de la veille ?",
+        "Comment rester à jour en IA ?"
+      ],
+      "responses": [
+        "Pour suivre l'IA : arXiv pour les articles de recherche, Hugging Face pour les modèles et jeux de données, et quelques newsletters ou chaînes spécialisées. Lisez d'abord le résumé et la conclusion d'un article, puis les figures.",
+        "Choisissez 2 ou 3 sources fiables et lisez-les régulièrement plutôt que de tout suivre."
+      ]
+    },
+    {
+      "tag": "hackathon_communaute",
+      "patterns": [
+        "C'est quoi un hackathon ?",
+        "Comment participer à une compétition Kaggle ?",
+        "Comment contribuer à l'open source ?",
+        "Comment trouver une communauté IA ?",
+        "Faut-il passer des certifications ?",
+        "C'est quoi une compétition de data science ?"
+      ],
+      "responses": [
+        "Un hackathon est un marathon de développement où l'on réalise un projet en équipe en quelques jours : excellent pour apprendre vite et se faire un réseau. Les compétitions Kaggle permettent de comparer ses modèles à ceux d'autres.",
+        "Contribuer à l'open source (corriger de la documentation, un petit bug) est un très bon signal pour les recruteurs. Les certifications aident un peu, mais vos projets comptent davantage."
+      ]
+    },
+    {
+      "tag": "motivation",
+      "patterns": [
+        "Je suis stressé",
+        "J'ai du mal à me motiver",
+        "Je suis fatigué",
+        "Je n'y arrive pas",
+        "Je suis découragé",
+        "Donne-moi de la motivation",
+        "Je stresse pour mes examens",
+        "Je procrastine trop",
+        "Je me sens perdu",
+        "Comment rester motivé ?",
+        "J'ai la flemme de travailler",
+        "J'ai peur d'échouer",
+        "Je suis épuisé par les partiels",
+        "Je suis fatigué de réviser",
+        "Les examens me stressent",
+        "J'en ai marre de travailler",
+        "Je n'ai plus envie de travailler",
+        "Je suis débordé par mes cours"
+      ],
+      "responses": [
+        "Découpez votre travail en petites étapes et commencez par la plus simple. Avancer un peu chaque jour vaut mieux qu'attendre d'être motivé.",
+        "Faites une pause, respirez, puis reprenez par une tâche de 25 minutes. Vous progressez plus que vous ne le pensez !",
+        "Vous n'êtes pas seul : tout le monde bloque parfois. Parlez-en à quelqu'un de confiance si cela dure."
+      ]
+    },
+    {
+      "tag": "methode_travail",
+      "patterns": [
+        "Comment mieux m'organiser ?",
+        "Comment réviser efficacement ?",
+        "C'est quoi la méthode Pomodoro ?",
+        "Comment gérer mon temps ?",
+        "Comment me concentrer ?",
+        "Comment apprendre plus vite ?",
+        "Comment mémoriser mes cours ?",
+        "Conseils pour étudier",
+        "Comment faire un planning ?"
+      ],
+      "responses": [
+        "Méthode Pomodoro : 25 minutes de travail concentré, 5 minutes de pause, et une pause plus longue après 4 cycles. Éteignez les notifications pendant ces 25 minutes.",
+        "Pour mémoriser : testez-vous plutôt que de relire, espacez vos révisions sur plusieurs jours et expliquez le cours à voix haute comme à un ami."
+      ]
+    },
+    {
+      "tag": "sommeil_sante",
+      "patterns": [
+        "Comment mieux dormir ?",
+        "J'ai du mal à dormir",
+        "Comment gérer le stress des examens ?",
+        "Je suis épuisé",
+        "Comment faire une pause efficace ?",
+        "Faut-il faire du sport pour étudier ?",
+        "Conseils pour être en forme",
+        "Comment éviter le burn-out ?"
+      ],
+      "responses": [
+        "Pour mieux dormir : horaires réguliers, pas d'écran dans l'heure avant le coucher, chambre fraîche et sombre. Le sommeil est essentiel à la mémorisation.",
+        "Alternez travail et pauses, bougez un peu chaque jour et gardez du temps pour vous. Si la fatigue persiste, parlez-en à un professionnel de santé ou à un proche."
+      ]
+    },
+    {
+      "tag": "confiance_soi",
+      "patterns": [
+        "Je manque de confiance en moi",
+        "Je ne me sens pas à la hauteur",
+        "Je compare avec les autres",
+        "Je suis nul en maths",
+        "Le syndrome de l'imposteur",
+        "Je pense que je ne suis pas assez bon",
+        "Les autres sont meilleurs que moi"
+      ],
+      "responses": [
+        "Le syndrome de l'imposteur touche beaucoup d'étudiants et de professionnels. Comparez-vous à vous-même d'il y a six mois plutôt qu'aux autres, et notez vos progrès.",
+        "Personne ne sait tout. Chaque projet terminé est une preuve concrète de vos compétences : regardez ce que vous avez déjà construit."
+      ]
+    },
+    {
+      "tag": "tristesse",
+      "patterns": [
+        "Je suis triste",
+        "Je ne vais pas bien",
+        "J'ai un coup de blues",
+        "Je me sens seul",
+        "Je suis déprimé",
+        "Ça ne va pas du tout",
+        "J'ai le moral bas",
+        "Je suis anxieux",
+        "Je me sens mal"
+      ],
+      "responses": [
+        "Je suis désolé que vous traversiez cela. Parler à une personne de confiance (ami, famille) peut vraiment aider. Si cela dure, un médecin ou un psychologue peut vous accompagner.",
+        "Prenez soin de vous : dormez, mangez, sortez un peu. Vous n'avez pas à tout porter seul."
+      ]
+    },
+    {
+      "tag": "detresse",
+      "patterns": [
+        "Je veux mourir",
+        "Je veux en finir",
+        "Je pense au suicide",
+        "Je ne veux plus vivre",
+        "J'ai envie de me faire du mal",
+        "Je n'ai plus envie de vivre",
+        "Je vais me faire du mal"
+      ],
+      "responses": [
+        "Je suis vraiment désolé que vous souffriez à ce point. Vous méritez de l'aide maintenant : en France, appelez le 3114 (numéro national de prévention du suicide, gratuit, 24h/24) ou le 112 en cas d'urgence. Si vous le pouvez, parlez à une personne proche. Je ne suis qu'un programme et ne peux pas vous accompagner comme un humain."
+      ]
+    },
+    {
+      "tag": "ennui",
+      "patterns": [
+        "Je m'ennuie",
+        "Que faire quand on s'ennuie ?",
+        "J'ai rien à faire",
+        "Propose-moi une activité",
+        "Idée pour occuper mon week-end",
+        "Je ne sais pas quoi faire",
+        "Occupe-moi"
+      ],
+      "responses": [
+        "Quelques idées : un petit projet de code, une série ou un film, une balade, un jeu de société, cuisiner une nouvelle recette ou appeler un ami.",
+        "Et si vous appreniez quelque chose de nouveau pendant 30 minutes : un tutoriel Python, une chaîne YouTube sur l'IA, un exercice sur Kaggle ?"
+      ]
+    },
+    {
+      "tag": "sport",
+      "patterns": [
+        "Tu aimes le sport ?",
+        "Parle-moi de football",
+        "Qui va gagner le match ?",
+        "Je veux faire du sport",
+        "Conseils pour la musculation",
+        "Comment prédire un match ?",
+        "Parle-moi du basket",
+        "Quel sport pratiquer ?",
+        "Quelles sont les règles du football ?",
+        "Comment commencer la course à pied ?",
+        "Parle-moi de tennis"
+      ],
+      "responses": [
+        "Le sport est excellent pour la forme et la concentration. Choisissez une activité qui vous plaît, c'est la clé pour s'y tenir.",
+        "Prédire un match est un bon projet de machine learning : forme récente, buts marqués, domicile ou extérieur, classement. Mais le sport reste très imprévisible !",
+        "Pour la course à pied : commencez par 20 minutes en alternant marche et course, 2 ou 3 fois par semaine, et augmentez progressivement."
+      ]
+    },
+    {
+      "tag": "fitness",
+      "patterns": [
+        "Comment perdre du poids ?",
+        "Programme de musculation débutant",
+        "Combien de fois s'entraîner par semaine ?",
+        "Que manger avant le sport ?",
+        "Comment prendre du muscle ?",
+        "Quels exercices faire à la maison ?",
+        "Comment s'étirer ?"
+      ],
+      "responses": [
+        "Pour débuter la musculation : 2 à 3 séances par semaine, des exercices de base (squats, pompes, tractions, gainage), une progression lente et du sommeil. Apprenez bien la technique avant d'augmenter les charges.",
+        "Une alimentation variée avec assez de protéines, de légumes et d'eau soutient l'entraînement. Pour un objectif précis (poids, santé), demandez conseil à un professionnel."
+      ]
+    },
+    {
+      "tag": "musique",
+      "patterns": [
+        "Tu aimes la musique ?",
+        "Quel style de musique écouter ?",
+        "Recommande-moi de la musique",
+        "Parle-moi de musique",
+        "Quelle musique pour travailler ?",
+        "Tu écoutes quoi comme musique ?",
+        "J'aime le rap",
+        "J'aime le rock",
+        "Je veux apprendre la guitare",
+        "Comment apprendre un instrument ?"
+      ],
+      "responses": [
+        "Pour travailler, la musique instrumentale, lo-fi ou classique aide à se concentrer sans distraire.",
+        "Dites-moi ce que vous aimez (rap, rock, électro, classique) et explorez les playlists de découverte de votre application de streaming. Pour un instrument : 15 minutes par jour valent mieux qu'une longue séance par semaine."
+      ]
+    },
+    {
+      "tag": "cuisine",
+      "patterns": [
+        "Que manger ce soir ?",
+        "Donne-moi une recette",
+        "Idée de repas rapide",
+        "Comment cuisiner des pâtes ?",
+        "J'ai faim",
+        "Une recette facile ?",
+        "Que cuisiner pour des amis ?",
+        "Idée de petit-déjeuner",
+        "Comment faire une omelette ?",
+        "Un dessert facile à faire ?"
+      ],
+      "responses": [
+        "Pour un repas rapide : pâtes à l'ail et à l'huile d'olive, omelette aux légumes, ou riz sauté avec des légumes et un œuf.",
+        "Un classique facile : faites cuire les pâtes 8 à 10 minutes dans l'eau salée, puis ajoutez une sauce tomate, du basilic et du parmesan.",
+        "Dessert simple : yaourt grec avec des fruits et un peu de miel, ou des crêpes (farine, œufs, lait)."
+      ]
+    },
+    {
+      "tag": "voyage",
+      "patterns": [
+        "Où partir en vacances ?",
+        "Idée de voyage",
+        "Parle-moi de voyages",
+        "Que visiter en France ?",
+        "Conseille-moi une destination",
+        "Je veux voyager",
+        "Que faire sur la Côte d'Azur ?",
+        "Quelle ville visiter ?",
+        "Comment préparer un voyage ?",
+        "Quelles villes visiter en Europe ?",
+        "Où partir cet été ?",
+        "Où partir ce week-end ?",
+        "Quelle destination pour les vacances ?",
+        "Une idée de week-end ?",
+        "Où aller en voyage ?"
+      ],
+      "responses": [
+        "En France : la Côte d'Azur, la Bretagne, les Alpes ou Paris selon vos envies. En Europe : Lisbonne, Rome, Barcelone ou Prague sont agréables et accessibles.",
+        "Sur la Côte d'Azur : Nice et sa Promenade des Anglais, Antibes, Èze, Cannes et les gorges du Verdon à quelques heures.",
+        "Pour préparer un voyage : fixez le budget, réservez transport et logement tôt, vérifiez les papiers d'identité et prévoyez une marge pour l'imprévu."
+      ]
+    },
+    {
+      "tag": "films_series",
+      "patterns": [
+        "Un film à voir ?",
+        "Recommande-moi une série",
+        "Que regarder ce soir ?",
+        "Parle-moi de cinéma",
+        "Tu aimes les films ?",
+        "Un bon film de science-fiction ?",
+        "Quelle série me conseilles-tu ?",
+        "Un film sur l'intelligence artificielle ?",
+        "Un bon film d'action ?",
+        "Je veux regarder une comédie"
+      ],
+      "responses": [
+        "Un classique de science-fiction sur l'IA : « Her » ou « Ex Machina ». Pour une série : « Black Mirror ».",
+        "Dites-moi votre genre préféré (action, comédie, science-fiction, drame) et je vous donne des idées.",
+        "Pour un film marquant : « Interstellar » en science-fiction ou « Intouchables » en comédie dramatique."
+      ]
+    },
+    {
+      "tag": "livres",
+      "patterns": [
+        "Un livre à lire ?",
+        "Recommande-moi un livre",
+        "Quels livres sur l'IA ?",
+        "Tu aimes lire ?",
+        "Comment lire plus ?",
+        "Un roman de science-fiction ?",
+        "Que lire cet été ?"
+      ],
+      "responses": [
+        "Pour la science-fiction : « Dune » de Frank Herbert ou « Fondation » d'Isaac Asimov. Sur l'IA : « Hands-On Machine Learning » d'Aurélien Géron pour pratiquer.",
+        "Pour lire plus : 15 minutes avant de dormir, un livre toujours à portée de main, et abandonnez sans culpabilité un livre qui ne vous plaît pas."
+      ]
+    },
+    {
+      "tag": "jeux_video",
+      "patterns": [
+        "Tu joues aux jeux vidéo ?",
+        "Recommande-moi un jeu vidéo",
+        "Quel jeu acheter ?",
+        "Parle-moi de jeux vidéo",
+        "Comment faire un jeu vidéo ?",
+        "C'est quoi Unity ?",
+        "C'est quoi Minecraft ?",
+        "Un jeu pour jouer entre amis ?"
+      ],
+      "responses": [
+        "Pour créer un jeu : Unity (C#) ou Godot (libre) sont de bons points de départ, et Pygame pour un premier jeu simple en Python.",
+        "Entre amis : Mario Kart, Overcooked ou Minecraft sont très populaires. Dites-moi si vous préférez l'aventure, la stratégie ou le multijoueur."
+      ]
+    },
+    {
+      "tag": "animaux_nature",
+      "patterns": [
+        "Tu aimes les animaux ?",
+        "Quel animal choisir ?",
+        "Parle-moi des chats",
+        "Parle-moi des chiens",
+        "Comment s'occuper d'un chien ?",
+        "Un animal pour étudiant ?",
+        "J'aime la nature"
+      ],
+      "responses": [
+        "Les animaux sont de très bons compagnons, mais ils demandent du temps et un budget. Pour un étudiant, un chat est souvent plus indépendant qu'un chien.",
+        "Passer du temps dehors aide aussi à se concentrer : une courte marche entre deux sessions de travail fait du bien."
+      ]
+    },
+    {
+      "tag": "culture_generale",
+      "patterns": [
+        "Quelle est la capitale de la France ?",
+        "Combien de continents y a-t-il ?",
+        "C'est quoi l'Union européenne ?",
+        "Qui a inventé l'ordinateur ?",
+        "C'est quoi la photosynthèse ?",
+        "Qu'est-ce que le Big Bang ?",
+        "Pourquoi le ciel est bleu ?",
+        "Combien de planètes dans le système solaire ?"
+      ],
+      "responses": [
+        "Quelques repères : la capitale de la France est Paris, il y a 7 continents (selon la convention la plus courante) et le système solaire compte 8 planètes. Le ciel paraît bleu car l'atmosphère diffuse davantage la lumière bleue du soleil.",
+        "Pour une question de culture générale plus précise, une encyclopédie en ligne sera plus fiable que moi : je ne suis entraîné que sur un petit nombre de sujets."
+      ]
+    },
+    {
+      "tag": "traduction_langues",
+      "patterns": [
+        "Comment dire bonjour en anglais ?",
+        "Comment apprendre une langue ?",
+        "Comment dire merci en espagnol ?",
+        "Traduis un mot pour moi",
+        "Tu peux traduire ?",
+        "Comment apprendre l'espagnol ?",
+        "Quelle langue apprendre ?"
+      ],
+      "responses": [
+        "Je ne suis pas un traducteur : pour cela, utilisez un outil comme DeepL ou un dictionnaire en ligne. Quelques mots : « bonjour » se dit hello en anglais et hola en espagnol.",
+        "Pour apprendre une langue : pratiquez un peu chaque jour, écoutez des podcasts ou des séries en version originale, et parlez dès que possible, même avec des fautes."
+      ]
+    },
+    {
+      "tag": "calcul",
+      "patterns": [
+        "Calcule pour moi",
+        "Combien font 2 plus 2 ?",
+        "Fais un calcul",
+        "Peux-tu faire des maths ?",
+        "Résous cette équation",
+        "Quelle est la racine carrée de 16 ?",
+        "Combien font 15 fois 12 ?"
+      ],
+      "responses": [
+        "Je ne sais pas calculer : je reconnais seulement des intentions. Pour un calcul, utilisez la calculatrice de votre appareil ou Python : print(15 * 12) affiche 180.",
+        "Les calculs ne font pas partie de mes compétences, mais Python est parfait pour ça : essayez dans un terminal ou un notebook Jupyter."
+      ]
+    },
+    {
+      "tag": "recherche_web",
+      "patterns": [
+        "Cherche sur internet",
+        "Va sur Google",
+        "Peux-tu chercher quelque chose en ligne ?",
+        "Donne-moi les actualités",
+        "Quelles sont les dernières nouvelles ?",
+        "Ouvre un site web",
+        "Quel est le cours du bitcoin ?"
+      ],
+      "responses": [
+        "Je n'ai pas accès à internet : je ne peux ni chercher en ligne ni donner les actualités du jour. Un moteur de recherche ou un site d'information sera plus adapté.",
+        "Je fonctionne entièrement dans votre navigateur, sans connexion à un serveur : je ne connais donc que ce pour quoi j'ai été entraîné."
+      ]
+    },
+    {
+      "tag": "confidentialite",
+      "patterns": [
+        "Mes données sont-elles en sécurité ?",
+        "Tu enregistres mes messages ?",
+        "Est-ce que tu gardes mes conversations ?",
+        "Mes messages sont-ils envoyés quelque part ?",
+        "Respectes-tu ma vie privée ?",
+        "Qui voit ce que j'écris ?",
+        "Mes données sont-elles stockées ?"
+      ],
+      "responses": [
+        "Vos messages restent dans votre navigateur : le modèle tourne localement et rien n'est envoyé à un serveur. L'historique est enregistré uniquement dans le stockage de votre navigateur, et le bouton « Nouvelle conversation » l'efface.",
+        "Aucune donnée n'est envoyée en ligne. Par prudence, ne partagez tout de même jamais de mots de passe ou d'informations bancaires dans une discussion."
+      ]
+    },
+    {
+      "tag": "feedback_site",
+      "patterns": [
+        "Comment améliorer ce site ?",
+        "J'ai une suggestion pour toi",
+        "Je veux signaler un bug",
+        "Comment contacter le développeur ?",
+        "Comment donner mon avis ?",
+        "Où trouver le code source ?",
+        "Peux-tu m'envoyer le code ?",
+        "Le code est-il disponible ?"
+      ],
+      "responses": [
+        "Vous pouvez contacter Lokmane via son profil LinkedIn ou GitHub, liés depuis la page d'accueil du portfolio. Le code du chatbot est publié sur son GitHub.",
+        "Merci pour votre retour ! Le meilleur moyen de le transmettre est de passer par les liens de contact du portfolio."
+      ]
+    }
+  ]
+}

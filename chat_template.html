@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assistant IA · Lokmane</title>
+<meta name="description" content="Assistant conversationnel basé sur un réseau de neurones PyTorch exécuté dans le navigateur.">
+<style>
+:root{
+  --bg:#ffffff; --side:#f4f5f7; --text:#1b2530; --muted:#6a7787; --line:#e3e7ec;
+  --user:#1f6f8b; --user-ink:#ffffff; --bot:#f1f3f6; --accent:#1f6f8b; --hover:#e8ecf0;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#10161c; --side:#0b1015; --text:#e6ecf1; --muted:#8c9bab; --line:#222e3a;
+        --user:#2b7e9b; --user-ink:#ffffff; --bot:#1a232c; --accent:#5ab4d1; --hover:#18222b;}
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex}
+button{font:inherit;color:inherit;cursor:pointer}
+aside{width:272px;background:var(--side);border-right:1px solid var(--line);padding:14px;display:flex;flex-direction:column;gap:6px;flex-shrink:0}
+aside h1{font-size:15px;margin:6px 8px 12px;display:flex;align-items:center;gap:8px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.new{border:1px solid var(--line);background:transparent;border-radius:10px;padding:10px 12px;text-align:left;font-weight:600}
+.new:hover,.topic:hover{background:var(--hover)}
+aside h2{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:16px 8px 4px;font-weight:600}
+.topic{border:0;background:transparent;border-radius:8px;padding:8px 10px;text-align:left;color:var(--muted);font-size:14px}
+.note{margin-top:auto;font-size:12px;color:var(--muted);padding:8px}
+main{flex:1;display:flex;flex-direction:column;min-width:0;height:100%}
+.top{display:none;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.top button{border:1px solid var(--line);background:transparent;border-radius:8px;padding:4px 10px}
+#scroll{flex:1;overflow-y:auto;padding:24px 16px}
+.col{max-width:760px;margin:0 auto}
+.welcome{text-align:center;margin-top:12vh}
+.welcome h2{font-size:30px;margin:0 0 8px}
+.welcome p{color:var(--muted);margin:0 0 26px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.chip{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 16px;font-size:14px}
+.chip:hover{background:var(--hover)}
+.msg{display:flex;margin:14px 0}
+.msg.user{justify-content:flex-end}
+.bubble{max-width:82%;padding:10px 16px;border-radius:18px;white-space:pre-wrap;overflow-wrap:anywhere}
+.user .bubble{background:var(--user);color:var(--user-ink);border-bottom-right-radius:6px}
+.bot .bubble{background:var(--bot);border-bottom-left-radius:6px}
+.avatar{width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--bg);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;margin-right:10px;flex-shrink:0}
+.typing span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:var(--muted);animation:b 1s infinite}
+.typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
+@keyframes b{0%,60%,100%{opacity:.3;transform:translateY(0)}30%{opacity:1;transform:translateY(-3px)}}
+.composer{padding:10px 16px 18px}
+.box{max-width:760px;margin:0 auto;display:flex;align-items:flex-end;gap:8px;border:1px solid var(--line);border-radius:24px;padding:8px 8px 8px 18px;background:var(--bg)}
+.box:focus-within{border-color:var(--accent)}
+textarea{flex:1;border:0;outline:0;resize:none;background:transparent;color:var(--text);font:inherit;max-height:160px;padding:6px 0}
+.send{border:0;background:var(--accent);color:var(--bg);width:38px;height:38px;border-radius:50%;font-size:18px;font-weight:700}
+.send:disabled{opacity:.35;cursor:default}
+.hint{text-align:center;font-size:12px;color:var(--muted);margin-top:8px}
+@media (max-width:760px){
+  aside{position:fixed;inset:0 auto 0 0;z-index:10;transform:translateX(-100%);transition:transform .2s}
+  aside.open{transform:none;box-shadow:0 0 0 100vmax rgba(0,0,0,.4)}
+  .top{display:flex}
+  .bubble{max-width:92%}
+  .welcome h2{font-size:24px}
+}
+</style>
+</head>
+<body>
+<aside id="side">
+  <h1><span class="dot"></span>Assistant de Lokmane</h1>
+  <button class="new" id="new">＋ Nouvelle conversation</button>
+  <h2>Sujets</h2>
+  <button class="topic" data-q="C'est quoi le machine learning ?">Machine learning</button>
+  <button class="topic" data-q="Qu'est-ce qu'un réseau de neurones ?">Réseaux de neurones</button>
+  <button class="topic" data-q="Quels projets IA faire ?">Idées de projets</button>
+  <button class="topic" data-q="Quelles études pour faire de l'IA ?">Études et carrière</button>
+  <button class="topic" data-q="Où apprendre à coder ?">Apprendre à coder</button>
+  <button class="topic" data-q="Raconte-moi une blague">Une blague</button>
+  <div class="note">Réseau de neurones PyTorch exporté et exécuté dans votre navigateur. Aucune donnée n'est envoyée.</div>
+</aside>
+
+<main>
+  <div class="top"><button id="menu" aria-label="Menu">☰</button><strong>Assistant de Lokmane</strong></div>
+  <div id="scroll"><div class="col" id="col"></div></div>
+  <div class="composer">
+    <form class="box" id="form">
+      <textarea id="input" rows="1" placeholder="Posez votre question…" autofocus></textarea>
+      <button class="send" id="send" type="submit" disabled aria-label="Envoyer">↑</button>
+    </form>
+    <div class="hint">Assistant à base de règles apprises (intentions) : il répond aux sujets pour lesquels il a été entraîné.</div>
+  </div>
+</main>
+
+<script>
+const MODEL = __MODEL_JSON__;
+
+/* ---------- Neural network (same as the PyTorch model) ---------- */
+function tokenize(text){
+  const t = text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
+  return (t.match(/[a-z0-9]+/g) || []).map(w => (w.length > 3 && w.endsWith('s')) ? w.slice(0, -1) : w);
+}
+function linear(layer, x){
+  return layer.w.map((row, i) => { let s = layer.b[i]; for (let j = 0; j < row.length; j++) s += row[j] * x[j]; return s; });
+}
+const relu = v => v.map(a => Math.max(0, a));
+function predict(message){
+  const words = new Set(tokenize(message));
+  const bag = MODEL.vocabulary.map(w => words.has(w) ? 1 : 0);
+  if (!bag.some(v => v === 1)) return null;
+  let h = relu(linear(MODEL.layers[0], bag));
+  h = relu(linear(MODEL.layers[1], h));
+  const out = linear(MODEL.layers[2], h);
+  const mx = Math.max(...out), e = out.map(v => Math.exp(v - mx)), s = e.reduce((a, b) => a + b, 0);
+  const p = e.map(v => v / s), k = p.indexOf(Math.max(...p));
+  return { tag: MODEL.intents[k], confidence: p[k] };
+}
+
+/* ---------- Functions linked to intents ---------- */
+const DAYS = ["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"];
+const MONTHS = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+const FUNCTIONS = {
+  heure: () => "Il est " + new Date().toLocaleTimeString('fr-FR', {hour:'2-digit', minute:'2-digit'}) + ".",
+  date: () => { const d = new Date(); return `Nous sommes le ${DAYS[d.getDay()]} ${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}.`; },
+  bourse: () => { const s = ['APPLE','META','NVIDIA','GS','MSFT'].sort(() => Math.random() - .5).slice(0, 3); return "Voici vos actions : " + s.join(", "); }
+};
+function reply(message){
+  const p = predict(message);
+  if (!p || p.confidence < MODEL.threshold) return MODEL.unknown;
+  if (FUNCTIONS[p.tag]) return FUNCTIONS[p.tag]();
+  const r = MODEL.responses[p.tag];
+  return r[Math.floor(Math.random() * r.length)];
+}
+
+/* ---------- Interface ---------- */
+const col = document.getElementById('col'), scroller = document.getElementById('scroll');
+const input = document.getElementById('input'), sendBtn = document.getElementById('send');
+let history = [], busy = false;
+
+function save(){ try { localStorage.setItem('chat-history', JSON.stringify(history.slice(-60))); } catch(e){} }
+function load(){ try { return JSON.parse(localStorage.getItem('chat-history') || '[]'); } catch(e){ return []; } }
+function toBottom(){ scroller.scrollTop = scroller.scrollHeight; }
+
+function welcome(){
+  col.innerHTML = '';
+  const w = document.createElement('div'); w.className = 'welcome';
+  w.innerHTML = '<h2>Bonjour 👋 Comment puis-je vous aider ?</h2><p>Posez-moi une question sur l\'IA, la programmation, les études, la carrière…</p>';
+  const chips = document.createElement('div'); chips.className = 'chips';
+  ["Qu'est-ce que l'IA ?", "Idée de projet en machine learning", "Comment trouver un stage en IA ?", "Raconte-moi une blague", "Quelle heure est-il ?"].forEach(q => {
+    const b = document.createElement('button'); b.className = 'chip'; b.textContent = q; b.onclick = () => ask(q); chips.appendChild(b);
+  });
+  w.appendChild(chips); col.appendChild(w);
+}
+function addMsg(role, text){
+  const m = document.createElement('div'); m.className = 'msg ' + role;
+  if (role === 'bot'){ const a = document.createElement('div'); a.className = 'avatar'; a.textContent = 'IA'; m.appendChild(a); }
+  const b = document.createElement('div'); b.className = 'bubble'; b.textContent = text; m.appendChild(b);
+  col.appendChild(m); toBottom(); return b;
+}
+function clearWelcome(){ const w = col.querySelector('.welcome'); if (w) w.remove(); }
+
+function ask(text){
+  text = text.trim(); if (!text || busy) return;
+  busy = true; clearWelcome();
+  addMsg('user', text); history.push({role:'user', text});
+  input.value = ''; autosize(); sendBtn.disabled = true;
+  const bubble = addMsg('bot', ''); bubble.innerHTML = '<span class="typing"><span></span><span></span><span></span></span>';
+  const answer = reply(text);
+  setTimeout(() => {
+    bubble.textContent = ''; let i = 0;
+    const t = setInterval(() => {
+      i += 2; bubble.textContent = answer.slice(0, i); toBottom();
+      if (i >= answer.length){ clearInterval(t); history.push({role:'bot', text:answer}); save(); busy = false; input.focus(); }
+    }, 14);
+  }, 350 + Math.random() * 350);
+}
+function reset(){ history = []; save(); welcome(); document.getElementById('side').classList.remove('open'); input.focus(); }
+
+function autosize(){ input.style.height = 'auto'; input.style.height = Math.min(input.scrollHeight, 160) + 'px'; }
+input.addEventListener('input', () => { autosize(); sendBtn.disabled = !input.value.trim(); });
+input.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey){ e.preventDefault(); ask(input.value); } });
+document.getElementById('form').addEventListener('submit', e => { e.preventDefault(); ask(input.value); });
+document.getElementById('new').onclick = reset;
+document.getElementById('menu').onclick = () => document.getElementById('side').classList.toggle('open');
+document.querySelectorAll('.topic').forEach(b => b.onclick = () => { document.getElementById('side').classList.remove('open'); ask(b.dataset.q); });
+
+history = load();
+if (history.length){ col.innerHTML = ''; history.forEach(m => addMsg(m.role, m.text)); } else { welcome(); }
+</script>
+</body>
+</html>
